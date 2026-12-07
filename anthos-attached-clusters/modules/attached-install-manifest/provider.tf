@@ -24,10 +24,6 @@ terraform {
       source  = "hashicorp/helm"
       version = "~> 3.0"
     }
-    local = {
-      source  = "hashicorp/local"
-      version = "~> 2.2"
-    }
   }
   required_version = ">= 1.0"
 }
