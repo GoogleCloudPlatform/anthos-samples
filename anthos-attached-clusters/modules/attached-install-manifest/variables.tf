@@ -14,12 +14,6 @@
  * limitations under the License.
  */
 
-variable "temp_dir" {
-  description = "Directory name to temporarily write out the helm chart for bootstrapping the attach process"
-  type        = string
-  default     = ""
-}
-
 variable "gcp_location" {
   description = "GCP location to create the attached resource in"
   type        = string

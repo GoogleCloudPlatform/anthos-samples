@@ -45,7 +45,7 @@ resource "kind_cluster" "cluster" {
 
 provider "helm" {
   alias = "bootstrap_installer"
-  kubernetes {
+  kubernetes = {
     host                   = kind_cluster.cluster.endpoint
     client_certificate     = kind_cluster.cluster.client_certificate
     client_key             = kind_cluster.cluster.client_key

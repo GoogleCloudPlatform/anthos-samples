@@ -59,7 +59,7 @@ data "google_project" "project" {
 
 provider "helm" {
   alias = "bootstrap_installer"
-  kubernetes {
+  kubernetes = {
     host                   = azurerm_kubernetes_cluster.aks.kube_config[0].host
     username               = azurerm_kubernetes_cluster.aks.kube_config[0].username
     password               = azurerm_kubernetes_cluster.aks.kube_config[0].password
